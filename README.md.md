@@ -6,3 +6,11 @@ En esta Evaluación de aprendizaje el aprendiz desarrollará actividades prácti
 
 La evaluación práctica permitirá evidenciar el manejo adecuado de herramientas de control de versiones y la aplicación de buenas prácticas en procesos de desarrollo de software.
 
+Comandos de Git
+
+Git add .
+git status
+git init 
+git commit -m ""
+
+
